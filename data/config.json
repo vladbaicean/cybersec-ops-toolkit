@@ -1,0 +1,24 @@
+{
+    "suspicious_extensions": ["*.bat", "*.sh", "*.exe", "*.js", "*.bin"],
+    "patterns": [
+        "password",
+        "username",
+        "passwd",
+        "private",
+        "public",
+        "secret",
+        "token",
+        "key",
+        "api_key",
+        "Bearer ",
+        "Authorization: ",
+        "eval(",
+        "cmd.exe",
+        "base64",
+        "/bin/sh",
+        "Basic ",
+        "<script>",
+        "wget",
+        "curl"
+    ]
+}

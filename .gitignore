@@ -1,0 +1,40 @@
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environment
+# =========================
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# Environment variables
+# =========================
+.env
+*.env
+
+# =========================
+# Project outputs
+# =========================
+reports/
+quarantine/
+data/screenshots/
+email_storage/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# OS junk files
+# =========================
+.DS_Store
+Thumbs.db

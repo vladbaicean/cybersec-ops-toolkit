@@ -1,0 +1,2 @@
+Hello, this is a clean file!
+It doesn't contain anything suspicious, so it won't be flagged by the file scanner.

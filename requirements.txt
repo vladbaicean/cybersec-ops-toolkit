@@ -1,0 +1,10 @@
+send2trash
+pytest
+scapy
+requests
+bs4
+rich
+paramiko
+whois
+selenium
+tabulate
